@@ -1,6 +1,6 @@
 .Container {
   width: 400px;
-  height: 600px;
+  height: 650px;
   margin: auto;
   margin-top: 150px;
   background: wheat;
@@ -42,4 +42,19 @@
   font-weight: 500;
   border-radius: 8px;
   cursor: pointer;
+}
+
+.Container .index {
+  margin: auto;
+  font-size: 18px;
+}
+
+.Container .correct {
+  background: #dffff2;
+  border-color: #00d397;
+}
+
+.Container .wrong {
+  background: #ffebeb;
+  border-color: #ff4a4a;
 }
